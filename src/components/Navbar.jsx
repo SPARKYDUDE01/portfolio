@@ -1,22 +1,22 @@
-import { NavLink } from "react-router-dom";
+import { Link } from "react-router-dom";
 
 export default function Navbar() {
-  const linkClass = ({ isActive }) =>
-    isActive
-      ? "text-white bg-white/10 px-3 py-1 rounded-lg"
-      : "text-gray-400 hover:text-white";
-
   return (
-    <nav className="flex justify-between px-12 py-6">
-      <h1 className="font-semibold">Shivanshi Singh</h1>
+    <nav className="flex justify-between items-center px-8 py-4 bg-[#0b0f1a]/80 backdrop-blur border-b border-white/10 sticky top-0 z-50">
+      
+      {/* Logo */}
+      <h1 className="text-lg font-semibold text-white">
+        Shivanshi Singh
+      </h1>
 
-      <div className="space-x-6 text-sm">
-        <NavLink to="/" className={linkClass}>Home</NavLink>
-        <NavLink to="/about" className={linkClass}>About</NavLink>
-        <NavLink to="/skills" className={linkClass}>Skills</NavLink>
-        <NavLink to="/projects" className={linkClass}>Projects</NavLink>
-        <NavLink to="/experience" className={linkClass}>Experience</NavLink>
-        <NavLink to="/contact" className={linkClass}>Contact</NavLink>
+      {/* Links */}
+      <div className="flex gap-6 text-sm text-gray-300">
+        <Link to="/" className="hover:text-white transition">Home</Link>
+        <Link to="/about" className="hover:text-white transition">About</Link>
+        <Link to="/skills" className="hover:text-white transition">Skills</Link>
+        <Link to="/projects" className="hover:text-white transition">Projects</Link>
+        <Link to="/experience" className="hover:text-white transition">Experience</Link>
+        <Link to="/contact" className="hover:text-white transition">Contact</Link>
       </div>
     </nav>
   );
